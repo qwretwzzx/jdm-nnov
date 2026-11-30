@@ -7,15 +7,14 @@
 
 body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    background-color: #0f0f0f; /* Глубокий темно-серый */
-    color: #e0e0e0; /* Мягкий белый (не режет глаз) */
+    background-color: #0f0f0f;
+    color: #e0e0e0;
     line-height: 1.6;
 }
 
 /* --- Шапка (Hero) --- */
 .hero {
     height: 100vh;
-    /* Темный оверлей, чтобы текст читался */
     background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8)), 
                 url('bg.jpg') no-repeat center center/cover;
     background-color: #000; 
@@ -27,8 +26,8 @@ body {
 
 .hero-content h1 {
     font-size: 5rem;
-    font-weight: 800; /* Жирный, строгий */
-    letter-spacing: 4px; /* Разрядка для брутальности */
+    font-weight: 800;
+    letter-spacing: 4px;
     margin-bottom: 10px;
     color: #ffffff;
     text-transform: uppercase;
@@ -46,18 +45,18 @@ body {
 .btn {
     display: inline-block;
     padding: 15px 40px;
-    background-color: #e60000; /* Чистый гоночный красный */
+    background-color: #e60000;
     color: #ffffff;
     text-decoration: none;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 1px;
-    border-radius: 2px; /* Минимум скруглений */
+    border-radius: 2px;
     transition: background-color 0.3s ease;
 }
 
 .btn:hover {
-    background-color: #b30000; /* Чуть темнее при наведении */
+    background-color: #b30000;
 }
 
 /* --- Блок с информацией --- */
@@ -75,7 +74,6 @@ body {
     letter-spacing: 2px;
     color: #ffffff;
     font-weight: 700;
-    /* Строгая линия под заголовком */
     position: relative;
     display: inline-block;
     padding-bottom: 10px;
@@ -113,7 +111,7 @@ body {
 }
 
 .card:hover {
-    border-color: #555; /* Едва заметная реакция на наведение */
+    border-color: #555;
 }
 
 .card h3 {
@@ -130,11 +128,23 @@ body {
     font-size: 1.1rem;
 }
 
+.tg-link {
+    color: #e60000;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.tg-link:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
 /* --- Галерея --- */
 .gallery-section {
     padding: 100px 20px;
     text-align: center;
-    background-color: #141414; /* Чуть светлее основного фона для разделения */
+    background-color: #141414;
 }
 
 .gallery {
@@ -156,14 +166,14 @@ body {
     height: 300px;
     object-fit: cover;
     transition: opacity 0.4s ease, transform 0.4s ease;
-    opacity: 0.7; /* Слегка приглушенные фото */
-    filter: grayscale(100%); /* Черно-белые фото — очень стильно */
+    opacity: 0.7;
+    filter: grayscale(100%);
 }
 
 .gallery-item:hover img {
     opacity: 1;
     transform: scale(1.03);
-    filter: grayscale(0%); /* Цвет появляется только при наведении */
+    filter: grayscale(0%);
 }
 
 /* --- Карта --- */
@@ -178,26 +188,12 @@ body {
     margin: 0 auto;
     border-radius: 4px;
     overflow: hidden;
-    /* Строгая рамка */
-    border: 1px solid #333; 
-    /* Убираем свечение */
-}
-/* --- Ссылка на Telegram в карточке --- */
-.tg-link {
-    color: #e60000; /* Наш строгий гоночный красный */
-    text-decoration: none;
-    font-weight: 600;
-    transition: color 0.3s ease;
+    border: 1px solid #333;
 }
 
-.tg-link:hover {
-    color: #ffffff;
-    text-decoration: underline;
-}
-
-/* --- Подвал сайта (Footer) --- */
+/* --- Подвал (Footer) --- */
 .site-footer {
-    background-color: #050505; /* Самый темный фон */
+    background-color: #050505;
     padding: 60px 20px 30px;
     text-align: center;
     border-top: 1px solid #222;
@@ -219,20 +215,19 @@ body {
 
 .footer-btn {
     margin-bottom: 40px;
-    background-color: transparent;
-    border: 2px solid #e60000;
-    color: #e60000;
+    background-color: #e60000;
+    color: #ffffff;
+    border: none;
 }
 
 .footer-btn:hover {
-    background-color: #e60000;
-    color: #ffffff;
+    background-color: #b30000;
 }
 
 .copyright {
-    font-size: 0.8rem !important;
-    color: #555555 !important;
-    margin-bottom: 0 !important;
+    font-size: 0.8rem;
+    color: #555555;
+    margin-bottom: 0;
     margin-top: 20px;
     border-top: 1px solid #1a1a1a;
     padding-top: 20px;
